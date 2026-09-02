@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lev-surgical-readiness",
+  "main": "worker/index.ts",
+  "account_id": "e0207033c02b93424b306b16260b1966",
+  "compatibility_date": "2026-08-28",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lev-surgical-readiness-d1",
+      "database_id": "c66cf5a9-3bb8-4ac9-8e1c-762d1f8c5215",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

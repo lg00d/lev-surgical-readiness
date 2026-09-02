@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1786553339294,
+      "tag": "0000_opposite_solo",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1786731580309,
+      "tag": "0001_tiny_legion",
+      "breakpoints": true
+    }
+  ]
+}
